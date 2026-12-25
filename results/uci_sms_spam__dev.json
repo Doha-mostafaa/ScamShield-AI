@@ -1,0 +1,100 @@
+{
+  "dataset": "uci_sms_spam",
+  "positive_label_means": "spam of any kind, not smishing",
+  "split": "dev",
+  "date": "2026-12-23",
+  "messages": 2706,
+  "positives": 359,
+  "unknown_rate": 0.0702,
+  "levels_by_label": {
+    "ham": {
+      "Low": 2327,
+      "Medium": 0,
+      "High": 1,
+      "Unknown": 19
+    },
+    "spam": {
+      "Low": 102,
+      "Medium": 81,
+      "High": 5,
+      "Unknown": 171
+    }
+  },
+  "legitimate_naming_an_institution": {
+    "messages": 2,
+    "flagged": 0,
+    "flagged_rate_ci95": [
+      0.0,
+      0.6576
+    ]
+  },
+  "rules_fired": {
+    "L2": 2429,
+    "U4": 139,
+    "M3": 62,
+    "U3": 46,
+    "M4": 19,
+    "U1": 5,
+    "H1": 3,
+    "H5": 3
+  },
+  "systems": {
+    "Text rules only": {
+      "tp": 71,
+      "fn": 288,
+      "fp": 1,
+      "tn": 2346,
+      "precision": 0.9861,
+      "recall": 0.1978,
+      "recall_ci95": [
+        0.1599,
+        0.2421
+      ],
+      "f1": 0.3295,
+      "false_positive_rate": 0.0004,
+      "false_positive_rate_ci95": [
+        0.0001,
+        0.0024
+      ],
+      "false_negative_rate": 0.8022
+    },
+    "URL analysis only": {
+      "tp": 0,
+      "fn": 359,
+      "fp": 0,
+      "tn": 2347,
+      "precision": null,
+      "recall": 0.0,
+      "recall_ci95": [
+        0.0,
+        0.0106
+      ],
+      "f1": 0.0,
+      "false_positive_rate": 0.0,
+      "false_positive_rate_ci95": [
+        0.0,
+        0.0016
+      ],
+      "false_negative_rate": 1.0
+    },
+    "Full system": {
+      "tp": 86,
+      "fn": 273,
+      "fp": 1,
+      "tn": 2346,
+      "precision": 0.9885,
+      "recall": 0.2396,
+      "recall_ci95": [
+        0.1983,
+        0.2863
+      ],
+      "f1": 0.3857,
+      "false_positive_rate": 0.0004,
+      "false_positive_rate_ci95": [
+        0.0001,
+        0.0024
+      ],
+      "false_negative_rate": 0.7604
+    }
+  }
+}

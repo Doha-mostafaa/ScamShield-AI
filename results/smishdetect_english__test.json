@@ -1,0 +1,123 @@
+{
+  "dataset": "smishdetect_english",
+  "positive_label_means": "smishing",
+  "split": "test",
+  "date": "2026-12-23",
+  "messages": 820,
+  "positives": 304,
+  "unknown_rate": 0.3317,
+  "levels_by_label": {
+    "normal": {
+      "Low": 286,
+      "Medium": 5,
+      "High": 0,
+      "Unknown": 15
+    },
+    "promo": {
+      "Low": 147,
+      "Medium": 2,
+      "High": 0,
+      "Unknown": 61
+    },
+    "smish": {
+      "Low": 15,
+      "Medium": 80,
+      "High": 13,
+      "Unknown": 196
+    }
+  },
+  "legitimate_naming_an_institution": {
+    "messages": 0,
+    "flagged": 0,
+    "flagged_rate_ci95": null
+  },
+  "rules_fired": {
+    "L2": 448,
+    "U3": 203,
+    "U4": 69,
+    "M4": 62,
+    "M3": 25,
+    "H2": 7,
+    "H1": 3,
+    "H5": 2,
+    "H6": 1
+  },
+  "systems": {
+    "Text rules only": {
+      "tp": 39,
+      "fn": 265,
+      "fp": 4,
+      "tn": 512,
+      "precision": 0.907,
+      "recall": 0.1283,
+      "recall_ci95": [
+        0.0953,
+        0.1706
+      ],
+      "f1": 0.2248,
+      "false_positive_rate": 0.0078,
+      "false_positive_rate_ci95": [
+        0.003,
+        0.0198
+      ],
+      "false_negative_rate": 0.8717
+    },
+    "URL analysis only": {
+      "tp": 0,
+      "fn": 304,
+      "fp": 0,
+      "tn": 516,
+      "precision": null,
+      "recall": 0.0,
+      "recall_ci95": [
+        0.0,
+        0.0125
+      ],
+      "f1": 0.0,
+      "false_positive_rate": 0.0,
+      "false_positive_rate_ci95": [
+        0.0,
+        0.0074
+      ],
+      "false_negative_rate": 1.0
+    },
+    "Full system": {
+      "tp": 93,
+      "fn": 211,
+      "fp": 7,
+      "tn": 509,
+      "precision": 0.93,
+      "recall": 0.3059,
+      "recall_ci95": [
+        0.2568,
+        0.3599
+      ],
+      "f1": 0.4604,
+      "false_positive_rate": 0.0136,
+      "false_positive_rate_ci95": [
+        0.0066,
+        0.0277
+      ],
+      "false_negative_rate": 0.6941
+    },
+    "Trained baseline (TF-IDF + logistic regression)": {
+      "tp": 291,
+      "fn": 13,
+      "fp": 11,
+      "tn": 505,
+      "precision": 0.9636,
+      "recall": 0.9572,
+      "recall_ci95": [
+        0.9282,
+        0.9748
+      ],
+      "f1": 0.9604,
+      "false_positive_rate": 0.0213,
+      "false_positive_rate_ci95": [
+        0.0119,
+        0.0378
+      ],
+      "false_negative_rate": 0.0428
+    }
+  }
+}

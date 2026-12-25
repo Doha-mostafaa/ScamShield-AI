@@ -1,0 +1,119 @@
+{
+  "dataset": "zenodo_arabic_sms",
+  "positive_label_means": "spam of any kind, not smishing",
+  "split": "test",
+  "date": "2026-12-23",
+  "messages": 14242,
+  "positives": 1644,
+  "unknown_rate": 0.072,
+  "levels_by_label": {
+    "ham": {
+      "Low": 12541,
+      "Medium": 1,
+      "High": 0,
+      "Unknown": 56
+    },
+    "spam": {
+      "Low": 623,
+      "Medium": 49,
+      "High": 2,
+      "Unknown": 970
+    }
+  },
+  "legitimate_naming_an_institution": {
+    "messages": 7,
+    "flagged": 0,
+    "flagged_rate_ci95": [
+      0.0,
+      0.3543
+    ]
+  },
+  "rules_fired": {
+    "L2": 13164,
+    "U3": 896,
+    "U4": 84,
+    "U1": 46,
+    "M4": 30,
+    "M3": 17,
+    "M1": 3,
+    "H1": 2
+  },
+  "systems": {
+    "Text rules only": {
+      "tp": 22,
+      "fn": 1622,
+      "fp": 1,
+      "tn": 12597,
+      "precision": 0.9565,
+      "recall": 0.0134,
+      "recall_ci95": [
+        0.0089,
+        0.0202
+      ],
+      "f1": 0.0264,
+      "false_positive_rate": 0.0001,
+      "false_positive_rate_ci95": [
+        0.0,
+        0.0004
+      ],
+      "false_negative_rate": 0.9866
+    },
+    "URL analysis only": {
+      "tp": 0,
+      "fn": 1644,
+      "fp": 0,
+      "tn": 12598,
+      "precision": null,
+      "recall": 0.0,
+      "recall_ci95": [
+        0.0,
+        0.0023
+      ],
+      "f1": 0.0,
+      "false_positive_rate": 0.0,
+      "false_positive_rate_ci95": [
+        0.0,
+        0.0003
+      ],
+      "false_negative_rate": 1.0
+    },
+    "Full system": {
+      "tp": 51,
+      "fn": 1593,
+      "fp": 1,
+      "tn": 12597,
+      "precision": 0.9808,
+      "recall": 0.031,
+      "recall_ci95": [
+        0.0237,
+        0.0406
+      ],
+      "f1": 0.0601,
+      "false_positive_rate": 0.0001,
+      "false_positive_rate_ci95": [
+        0.0,
+        0.0004
+      ],
+      "false_negative_rate": 0.969
+    },
+    "Trained baseline (TF-IDF + logistic regression)": {
+      "tp": 1625,
+      "fn": 19,
+      "fp": 12,
+      "tn": 12586,
+      "precision": 0.9927,
+      "recall": 0.9884,
+      "recall_ci95": [
+        0.982,
+        0.9926
+      ],
+      "f1": 0.9906,
+      "false_positive_rate": 0.001,
+      "false_positive_rate_ci95": [
+        0.0005,
+        0.0017
+      ],
+      "false_negative_rate": 0.0116
+    }
+  }
+}

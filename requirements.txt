@@ -1,0 +1,18 @@
+# The complete rule-based system and the web app. Runs on any laptop, no GPU.
+# Needs Python 3.12 or newer, tested with 3.13. The versions are the ones the tests were run with.
+pydantic==2.14.4
+tldextract==5.4.0
+idna==3.22
+rapidfuzz==4.0.1
+fastapi==0.168.4
+uvicorn==0.58.0
+
+# Demo link (scripts/demo.py)
+pyngrok==9.1.5
+
+# Tests and evaluation
+pytest==9.2.0
+httpx==0.29.0
+scikit-learn==1.10.0
+pandas==3.1.2
+pyarrow==26.0.1

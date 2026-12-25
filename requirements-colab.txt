@@ -1,0 +1,9 @@
+# What a Colab notebook still needs. No exact versions, so Colab's own packages are not downgraded.
+pydantic>=2.10
+tldextract>=5.3
+idna>=3.7
+rapidfuzz>=3.10
+fastapi>=0.115
+uvicorn>=0.32
+pyngrok>=7.2
+-r requirements-ai.txt

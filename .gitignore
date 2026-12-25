@@ -1,0 +1,20 @@
+# Downloaded data (see docs/EVALUATION.md) and generated files
+data/external/
+storage/
+results/llm/
+__pycache__/
+.pytest_cache/
+
+# Secrets and local environments
+.env
+.venv/
+venv/
+
+
+
+
+
+
+
+
+

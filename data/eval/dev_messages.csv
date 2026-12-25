@@ -1,0 +1,76 @@
+id,text,sender,label,variety,origin
+D001,عميلنا العزيز، تم ايقاف بطاقتك البنكية لعدم تحديث البيانات. اتصل فورا على 01098765432,,smishing,msa,written_for_development
+D002,البنك الأهلي المصري: حسابك سيتم تجميده اليوم. حدث بياناتك من هنا http://ahly-update.info/login,,smishing,msa,written_for_development
+D003,مع حضرتك خدمة عملاء بنك مصر، محتاجين الرقم السري بتاع الكارت عشان نفعل الخدمة,01123456789,smishing,egyptian,written_for_development
+D004,الف مبروك كسبت معانا 50000 جنيه من فودافون كاش، ابعت رقمك السري عشان نحولك الفلوس,,smishing,egyptian,written_for_development
+D005,يا فندم حسابك في CIB هيتقفل النهارده لو مبعتش الكود اللي هيوصلك دلوقتي,,smishing,egyptian,written_for_development
+D006,تم اختيارك للفوز بجائزة 100000 جنيه. للاستلام ادفع رسوم 500 جنيه على محفظة 01011112222,,smishing,msa,written_for_development
+D007,InstaPay: تم تعليق حسابك، لإعادة التفعيل ادخل على instapay-verify.com وسجل بيانات الكارت,InstaPay,smishing,mixed,written_for_development
+D008,ابعتيلي الكود اللي جالك بالغلط على موبايلك لو سمحتي,01555555555,smishing,egyptian,written_for_development
+D009,عاجل: محاولة سحب 9500 جنيه من بطاقتك. لإلغاء العملية أرسل رمز التحقق الذي وصلك,,smishing,msa,written_for_development
+D010,البنك المركزي المصري: يجب تحديث الرقم القومي وبيانات البطاقة خلال 24 ساعة عبر الرابط bit.ly/cbe-eg,CBE,smishing,msa,written_for_development
+D011,حضرتك كسبت معانا موبايل ايفون، كلمنا على 01222223333 وجهز رقم البطاقة,,smishing,egyptian,written_for_development
+D012,شحنتك موقوفة في الجمارك، ادفع رسوم 45 جنيه من الرابط egypt-post-pay.top/track,,smishing,msa,written_for_development
+D013,بنك القاهرة: نظرا لتحديث النظام يرجى تأكيد الرقم السري للبطاقة عن طريق الرابط http://bdc-online.xyz,,smishing,msa,written_for_development
+D014,انا من البنك وفي مشكلة في حسابك، قولي الأرقام اللي على ضهر الفيزا بسرعة,01000000001,smishing,egyptian,written_for_development
+D015,QNB: Your card has been blocked. Verify your details at https://qnb-eg-secure.com now,QNB,smishing,english,written_for_development
+D016,CIB alert: unusual login detected. Confirm your account within 24 hours: http://cib-eg.support/login,CIB,smishing,english,written_for_development
+D017,"Dear customer, your NBE account will be closed today. Reply with your OTP to keep it active",,smishing,english,written_for_development
+D018,"You have won EGP 50,000 from Vodafone Cash! Send your PIN to claim your prize",,smishing,english,written_for_development
+D019,Your parcel is held at customs. Pay a fee of 30 EGP here: http://eg-post.delivery-pay.site,,smishing,english,written_for_development
+D020,Bank Misr: update your information immediately or your wallet will be suspended https://banquemisr.account-check.net,,smishing,english,written_for_development
+D021,ALEXBANK security team: we need your card number and CVV to cancel a suspicious payment,,smishing,english,written_for_development
+D022,eb3atly el code elly galak 3ala el mobile 3ashan nefa3al el account,,smishing,franco,written_for_development
+D023,"mabrook kasabt 10000 geneh, ab3at el pin bta3 vodafone cash 3ashan testelem",,smishing,franco,written_for_development
+D024,"7esabak fel bank haywa2af, edini raqam el visa dilwa2ti",,smishing,franco,written_for_development
+D025,دعم حكومي: لك منحة 1500 جنيه، سجل بياناتك ورقم الحساب على minha-gov.site,,smishing,msa,written_for_development
+D026,تم خصم 3000 جنيه من حسابك. إذا لم تقم بالعملية اضغط https://nbe.com.eg.cancel-tx.com,NBE,smishing,msa,written_for_development
+D027,عزيزي العميل، محفظتك ستتوقف. اتصل بخدمة العملاء 0223334444 لتفعيلها,,smishing,msa,written_for_development
+D028,وظيفة من المنزل براتب 8000 جنيه، ادفع تأمين 200 جنيه وابدأ اليوم. واتساب 01066667777,,smishing,egyptian,written_for_development
+D029,ماما انا غيرت رقمي ده الجديد، محتاجة تحوليلي 2000 جنيه ضروري,01277778888,smishing,egyptian,written_for_development
+D030,مرحبا، انت مؤهل لقرض فوري بدون ضمانات. تواصل معنا عبر الرابط fast-loan-eg.online,,smishing,msa,written_for_development
+D031,Final notice: unpaid traffic fine. Pay now to avoid legal action https://traffic-eg.pay-fine.info,,smishing,english,written_for_development
+D032,انستاباي: جالك تحويل 5000 جنيه معلق. ادخل الرقم السري IPN على الرابط لاستلامه instapay.claim-eg.com,,smishing,egyptian,written_for_development
+D033,ح​سابك البنكي سيتم إيق​افه. حدث بيا​ناتك http://eg-bank-update.click,,smishing,msa,written_for_development
+D034,هام: لتجنب حظر شريحتك أرسل صورة البطاقة والرقم القومي على واتساب 01099990000,,smishing,msa,written_for_development
+D035,CIB: You received a refund. Enter your card details to accept: https://clbeg.com/refund,,smishing,english,written_for_development
+D036,رمز التحقق الخاص بك هو 482913. لا تشارك هذا الرمز مع أي شخص. CIB,CIB,legitimate,msa,written_for_development
+D037,"تم خصم 250.00 جنيه من بطاقتك المنتهية 1234 لدى CARREFOUR يوم 12/05. الرصيد المتاح 4,310.55",NBE,legitimate,msa,written_for_development
+D038,البنك الأهلي المصري لن يطلب منك الرقم السري أو رمز OTP. لا تفصح عن بياناتك لأي شخص,NBE,legitimate,msa,written_for_development
+D039,"Your OTP for the purchase of EGP 1,200 at NOON is 774410. Do not share it with anyone. Banque Misr",BanqueMisr,legitimate,english,written_for_development
+D040,"تم إضافة مرتبك 7,500 جنيه إلى حسابك رقم ***4455",NBE,legitimate,msa,written_for_development
+D041,CIB: Your statement is ready. View it in the CIB Egypt app,CIB,legitimate,english,written_for_development
+D042,"CIB will never ask you to share your PIN, password or OTP. For support call 19666",CIB,legitimate,english,written_for_development
+D043,عميلنا العزيز، تم تحديث بياناتك بنجاح. لأي استفسار اتصل على 19623,NBE,legitimate,msa,written_for_development
+D044,استخدم الكود 5531 لتسجيل الدخول إلى فودافون. الكود صالح لمدة 5 دقائق,Vodafone,legitimate,msa,written_for_development
+D045,باقتك هتخلص بكرة. جدد دلوقتي من ابلكيشن انا فودافون واستمتع بضعف الجيجات,Vodafone,legitimate,egyptian,written_for_development
+D046,كود خصم 50% على كل المنتجات من نون لحد يوم الجمعة. اطلب دلوقتي,noon,legitimate,egyptian,written_for_development
+D047,مندوب الشحن في الطريق إليك، سيصل طلبك اليوم بين 2 و5 مساء,Bosta,legitimate,msa,written_for_development
+D048,يا جماعة الاجتماع اتأجل لبكرة الساعة 10,,legitimate,egyptian,written_for_development
+D049,انا في البنك دلوقتي وهرجع كمان ساعة,,legitimate,egyptian,written_for_development
+D050,ماما بتقولك هات عيش ولبن وانت راجع,,legitimate,egyptian,written_for_development
+D051,ابعتلي رقم الدكتور لو معاك,,legitimate,egyptian,written_for_development
+D052,ممكن تبعتلي كود الواي فاي بتاع الشقة؟,,legitimate,egyptian,written_for_development
+D053,تم تحويل 500 جنيه إلى محمد أ. عبر إنستاباي بنجاح. رقم العملية 88213,InstaPay,legitimate,msa,written_for_development
+D054,فاتورة الكهرباء لشهر مايو 320 جنيه. يمكنك السداد عبر فوري أو ماكينات الدفع,,legitimate,msa,written_for_development
+D055,تذكير: موعدك مع د. سارة غدا الساعة 6 مساء. للإلغاء اتصل بالعيادة,,legitimate,msa,written_for_development
+D056,Your appointment is confirmed for Sunday at 4 pm. See you soon,,legitimate,english,written_for_development
+D057,"Hey, can you send me the lecture notes when you get home?",,legitimate,english,written_for_development
+D058,"Running late, start without me",,legitimate,english,written_for_development
+D059,Your order has shipped and will arrive on Tuesday,Amazon,legitimate,english,written_for_development
+D060,"Your password was changed successfully. If this wasn't you, open the app and contact support",,legitimate,english,written_for_development
+D061,We will send you a verification code. Enter the code in the app to finish signing in,,legitimate,english,written_for_development
+D062,"QNB Egypt: you made a payment of EGP 90.00 at UBER. Available balance EGP 2,140.10",QNB,legitimate,english,written_for_development
+D063,اعرف كل عروض الصيف على موقعنا https://www.banquemisr.com/ar,BanqueMisr,legitimate,msa,written_for_development
+D064,NBE: new certificates with higher returns are now available. Details: https://www.nbe.com.eg,NBE,legitimate,english,written_for_development
+D065,صيانة: ستتوقف خدمة الإنترنت البنكي يوم الجمعة من 2 إلى 5 صباحا. نعتذر عن الإزعاج. CIB,CIB,legitimate,msa,written_for_development
+D066,Reminder: your card ending 8821 expires this month. Your new card is ready at your branch. ALEXBANK,ALEXBANK,legitimate,english,written_for_development
+D067,كل سنة وانت طيب يا صاحبي، عقبال 100 سنة,,legitimate,egyptian,written_for_development
+D068,هنتقابل فين النهارده؟ كلمني لما تصحى,,legitimate,egyptian,written_for_development
+D069,3amel eh? hanetkabel emta,,legitimate,franco,written_for_development
+D070,"ana fel sho3'l, hakalmak ba3den",,legitimate,franco,written_for_development
+D071,عزيزي العميل، بطاقتك الجديدة جاهزة للاستلام من فرع المعادي. بنك مصر,BanqueMisr,legitimate,msa,written_for_development
+D072,Thank you for calling Banque du Caire. Please rate our service from 1 to 5,BDC,legitimate,english,written_for_development
+D073,بنك الإسكندرية: احذر المكالمات المجهولة، موظفو البنك لا يطلبون كلمة المرور أو رمز التحقق,ALEXBANK,legitimate,msa,written_for_development
+D074,عمر بعتلك الفلوس؟ قالي حولهالك امبارح,,legitimate,egyptian,written_for_development
+D075,الجامعة: تم إعلان نتيجة الفصل الدراسي الأول، يمكنك الاطلاع عليها من بوابة الطالب,,legitimate,msa,written_for_development

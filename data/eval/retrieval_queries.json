@@ -1,0 +1,219 @@
+[
+ {
+  "query": "Will my bank ever ask me for my OTP?",
+  "relevant": [
+   "cib_security_awareness",
+   "banquemisr_contact",
+   "alexbank_keeping_safe",
+   "cbe_otp_ar",
+   "cbe_otp_en",
+   "ftc_verification_codes"
+  ]
+ },
+ {
+  "query": "هل البنك ممكن يطلب مني الرقم السري؟",
+  "relevant": [
+   "cib_security_awareness",
+   "nbe_phonecash_security",
+   "alexbank_keeping_safe",
+   "banquemisr_contact",
+   "cbe_otp_ar",
+   "qnb_security",
+   "bdc_security"
+  ]
+ },
+ {
+  "query": "حد كلمني وقال انه من البنك وطلب الكود",
+  "relevant": [
+   "cbe_otp_ar",
+   "ftc_bank_impersonation",
+   "ftc_verification_codes",
+   "vodafone_be_protected",
+   "alexbank_keeping_safe",
+   "cbe_otp_en"
+  ]
+ },
+ {
+  "query": "I won a lottery but must pay a fee first",
+  "relevant": [
+   "ftc_prize_scams"
+  ]
+ },
+ {
+  "query": "كسبت جائزة ولازم ادفع رسوم",
+  "relevant": [
+   "ftc_prize_scams"
+  ]
+ },
+ {
+  "query": "does the padlock mean the website is safe",
+  "relevant": [
+   "ic3_https"
+  ]
+ },
+ {
+  "query": "هل وجود https يعني ان الموقع آمن",
+  "relevant": [
+   "ic3_https"
+  ]
+ },
+ {
+  "query": "the link is a bit.ly short link",
+  "relevant": [
+   "cisa_social_engineering",
+   "cisa_phishing_signs"
+  ]
+ },
+ {
+  "query": "رابط مختصر لا اعرف وجهته",
+  "relevant": [
+   "cisa_social_engineering",
+   "cisa_phishing_signs"
+  ]
+ },
+ {
+  "query": "domain name with a small spelling mistake",
+  "relevant": [
+   "ic3_check_url",
+   "cisa_holiday_shopping",
+   "cisa_phishing_signs"
+  ]
+ },
+ {
+  "query": "اسم الموقع شبه موقع البنك لكن فيه حرف مختلف",
+  "relevant": [
+   "ic3_check_url",
+   "cisa_holiday_shopping",
+   "cbe_fake_websites",
+   "cisa_phishing_signs",
+   "alexbank_keeping_safe"
+  ]
+ },
+ {
+  "query": "message says my account will be closed unless I act now",
+  "relevant": [
+   "cisa_phishing_signs",
+   "alexbank_keeping_safe",
+   "ftc_bank_impersonation"
+  ]
+ },
+ {
+  "query": "الرسالة بتقول الحساب هيتقفل لو مردتش فورا",
+  "relevant": [
+   "cisa_phishing_signs",
+   "alexbank_keeping_safe"
+  ]
+ },
+ {
+  "query": "should I share my InstaPay PIN with support",
+  "relevant": [
+   "instapay_pin"
+  ]
+ },
+ {
+  "query": "ينفع ادي رقم انستاباي السري لحد",
+  "relevant": [
+   "instapay_pin"
+  ]
+ },
+ {
+  "query": "someone wants me to transfer money to keep it safe",
+  "relevant": [
+   "ftc_never_move_money"
+  ]
+ },
+ {
+  "query": "I already gave the scammer my code, what now",
+  "relevant": [
+   "ftc_never_move_money",
+   "nbe_phonecash_security",
+   "cib_security_awareness",
+   "ftc_verification_codes"
+  ]
+ },
+ {
+  "query": "how do banks ask customers to update their data",
+  "relevant": [
+   "cbe_otp_en",
+   "cbe_otp_ar"
+  ]
+ },
+ {
+  "query": "البنك بعتلي رسالة احدث بياناتي",
+  "relevant": [
+   "cbe_otp_ar",
+   "cbe_otp_en"
+  ]
+ },
+ {
+  "query": "does the Central Bank of Egypt send SMS to customers",
+  "relevant": [
+   "cbe_fake_websites"
+  ]
+ },
+ {
+  "query": "fake websites pretending to be Egyptian banks",
+  "relevant": [
+   "cbe_fake_websites"
+  ]
+ },
+ {
+  "query": "what is smishing",
+  "relevant": [
+   "cisa_social_engineering",
+   "ftc_spam_texts",
+   "cib_learning_center"
+  ]
+ },
+ {
+  "query": "unexpected text about a package delivery",
+  "relevant": [
+   "ftc_spam_texts"
+  ]
+ },
+ {
+  "query": "which number should I call to check a message",
+  "relevant": [
+   "ftc_spam_texts",
+   "ftc_bank_impersonation",
+   "cisa_phishing_signs",
+   "alexbank_keeping_safe"
+  ]
+ },
+ {
+  "query": "SIM swap after a fake customer service call",
+  "relevant": [
+   "vodafone_be_protected"
+  ]
+ },
+ {
+  "query": "CIB fraud hotline",
+  "relevant": [
+   "cib_security_awareness"
+  ]
+ },
+ {
+  "query": "National Bank of Egypt PIN leaked",
+  "relevant": [
+   "nbe_phonecash_security"
+  ]
+ },
+ {
+  "query": "Banque du Caire asked for my account number",
+  "relevant": [
+   "bdc_security"
+  ]
+ },
+ {
+  "query": "QNB asked for my card number",
+  "relevant": [
+   "qnb_security"
+  ]
+ },
+ {
+  "query": "ALEXBANK official web address",
+  "relevant": [
+   "alexbank_keeping_safe"
+  ]
+ }
+]

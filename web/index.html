@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#07553f">
+<title>Check a message · ScamShield AI</title>
+<link rel="icon" href="/static/icon.svg" type="image/svg+xml">
+<script src="/static/js/boot.js"></script>
+<link rel="stylesheet" href="/static/style.css">
+<script type="module" src="/static/js/check.js"></script>
+</head>
+<body data-page="check">
+<a class="skip" href="#main" data-t="skip">Skip to content</a>
+<section class="welcome" id="welcome" aria-labelledby="welcome-title">
+  <p class="brand" dir="ltr">ScamShield AI</p>
+  <h1 id="welcome-title" data-t="start.title">Got a suspicious message?</h1>
+  <p data-t="start.text">Paste it here to see what looks wrong and what to do next.</p>
+  <button id="begin" type="button" data-t="start.button">Start checking</button>
+</section>
+<header class="top"></header>
+<main id="main">
+<div class="backbar"><button class="round" id="back" type="button"></button><p data-t="result.title">Result</p></div>
+<div class="hero">
+  <div data-beam></div>
+  <h1 id="ask" tabindex="-1" data-t="check.title">Check a suspicious message</h1>
+  <p class="lede" data-t="check.lede">Paste an SMS or a link. You will see what was found, what could not be checked, and what to do next.</p>
+</div>
+<div class="wrap check">
+  <div class="left">
+    <section class="composer card" aria-labelledby="ask">
+      <form id="form" novalidate>
+        <label for="message" data-t="check.message">Message or link</label>
+        <textarea id="message" name="message" rows="5" dir="auto" required aria-describedby="hint error"></textarea>
+        <div class="row between small"><span id="hint" data-t="check.hint">Do not paste your own codes or card number.</span><span id="count" aria-hidden="true"></span></div>
+        <label for="sender"><span data-t="check.sender">Sender shown on your phone</span> <span class="soft" data-t="optional">(optional)</span></label>
+        <input id="sender" name="sender" maxlength="60" autocomplete="off">
+        <label class="tick" id="ai-row" hidden><input type="checkbox" id="ai" checked> <span id="ai-label"></span></label>
+        <p id="error" class="error" role="alert" hidden></p>
+        <button class="primary" id="submit" type="submit" data-t="check.submit">Check message</button>
+      </form>
+      <h2 data-t="check.examples">Try an example</h2>
+      <ul id="examples"></ul>
+    </section>
+    <div class="stack" id="aside"></div>
+  </div>
+  <section class="stack" id="report"></section>
+</div>
+<p class="sr" id="live" role="status"></p>
+</main>
+<footer class="bottom"></footer>
+<noscript><p class="wrap">This site needs JavaScript to analyze messages.</p></noscript>
+</body>
+</html>

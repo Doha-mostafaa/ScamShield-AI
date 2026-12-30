@@ -1,0 +1,312 @@
+{
+  "about": "Official domains and hotlines. 'provisional' = found on the institution's own pages through a web search and still waiting for a team member to open the source and confirm it. See docs/REGISTRY.md.",
+  "institutions": [
+    {
+      "id": "nbe",
+      "name_en": "National Bank of Egypt",
+      "name_ar": "البنك الأهلي المصري",
+      "aliases": [
+        "National Bank of Egypt",
+        "NBE",
+        "البنك الأهلي المصري",
+        "البنك الأهلي",
+        "بنك الأهلي",
+        "الأهلي المصري",
+        "AlAhly Net",
+        "Al Ahly Net",
+        "الأهلي نت"
+      ],
+      "brand_tokens": [
+        "nbe",
+        "nbegypt",
+        "البنكالاهلي",
+        "بنكالاهلي"
+      ],
+      "domains": [
+        {
+          "domain": "nbe.com.eg",
+          "source_url": "https://www.nbe.com.eg/AssetsManager/b8abf816-893c-419b-b10a-c3c0335f9d63.pdf",
+          "found_on": "2026-12-23",
+          "status": "provisional",
+          "verified_by": "",
+          "last_verified": null
+        }
+      ],
+      "phones": [
+        {
+          "number": "19623",
+          "source_url": "https://www.nbe.com.eg/AssetsManager/b8abf816-893c-419b-b10a-c3c0335f9d63.pdf"
+        }
+      ]
+    },
+    {
+      "id": "banquemisr",
+      "name_en": "Banque Misr",
+      "name_ar": "بنك مصر",
+      "aliases": [
+        "Banque Misr",
+        "BanqueMisr",
+        "Bank Misr",
+        "بنك مصر",
+        "BM Online"
+      ],
+      "brand_tokens": [
+        "banquemisr",
+        "bankmisr",
+        "بنكمصر"
+      ],
+      "domains": [
+        {
+          "domain": "banquemisr.com",
+          "source_url": "https://www.banquemisr.com/en/CONTACT-US/Chat-bot",
+          "found_on": "2026-12-23",
+          "status": "provisional",
+          "verified_by": "",
+          "last_verified": null
+        }
+      ],
+      "phones": []
+    },
+    {
+      "id": "cib",
+      "name_en": "Commercial International Bank (CIB)",
+      "name_ar": "البنك التجاري الدولي (CIB)",
+      "aliases": [
+        "CIB",
+        "CIB Egypt",
+        "Commercial International Bank",
+        "البنك التجاري الدولي",
+        "سي اي بي"
+      ],
+      "brand_tokens": [
+        "cib",
+        "cibeg",
+        "cibegypt"
+      ],
+      "domains": [
+        {
+          "domain": "cibeg.com",
+          "source_url": "https://www.cibeg.com/en/personal/ways-to-bank/security-awareness",
+          "found_on": "2026-12-23",
+          "status": "provisional",
+          "verified_by": "",
+          "last_verified": null
+        }
+      ],
+      "phones": [
+        {
+          "number": "19666",
+          "source_url": "https://www.cibeg.com/en/personal/ways-to-bank/security-awareness"
+        }
+      ]
+    },
+    {
+      "id": "qnb",
+      "name_en": "QNB Egypt",
+      "name_ar": "بنك قطر الوطني مصر (QNB)",
+      "aliases": [
+        "QNB",
+        "QNB Egypt",
+        "QNB ALAHLI",
+        "QNBALAHLI",
+        "Qatar National Bank",
+        "بنك قطر الوطني",
+        "قطر الوطني الأهلي"
+      ],
+      "brand_tokens": [
+        "qnb",
+        "qnbalahli"
+      ],
+      "domains": [
+        {
+          "domain": "qnb.com.eg",
+          "source_url": "https://www.qnb.com.eg/sites/qnb/qnbegypt/en/enqnbalert.html",
+          "found_on": "2026-12-23",
+          "status": "provisional",
+          "verified_by": "",
+          "last_verified": null
+        },
+        {
+          "domain": "qnbalahli.com",
+          "source_url": "https://mbs.qnbalahli.com/CardManagement/",
+          "found_on": "2026-12-23",
+          "status": "provisional",
+          "verified_by": "",
+          "last_verified": null
+        }
+      ],
+      "phones": [
+        {
+          "number": "19700",
+          "source_url": "https://www.qnb.com.eg/sites/qnb/qnbegypt/document/en/endigitalservicesapplication"
+        }
+      ]
+    },
+    {
+      "id": "alexbank",
+      "name_en": "ALEXBANK",
+      "name_ar": "بنك الإسكندرية",
+      "aliases": [
+        "ALEXBANK",
+        "Alex Bank",
+        "Bank of Alexandria",
+        "بنك الإسكندرية",
+        "بنك اسكندرية"
+      ],
+      "brand_tokens": [
+        "alexbank",
+        "بنكالاسكندريه"
+      ],
+      "domains": [
+        {
+          "domain": "alexbank.com",
+          "source_url": "https://www.alexbank.com/en/retail/our-group/keeping-you-safe.html",
+          "found_on": "2026-12-23",
+          "status": "provisional",
+          "verified_by": "",
+          "last_verified": null
+        }
+      ],
+      "phones": [
+        {
+          "number": "19033",
+          "source_url": "https://www.alexbank.com/en/enterprise/contact-us.html"
+        },
+        {
+          "number": "19044",
+          "source_url": "https://www.alexbank.com/en/private/contact-us.html"
+        }
+      ]
+    },
+    {
+      "id": "bdc",
+      "name_en": "Banque du Caire",
+      "name_ar": "بنك القاهرة",
+      "aliases": [
+        "Banque du Caire",
+        "BanqueduCaire",
+        "Bank of Cairo",
+        "بنك القاهرة"
+      ],
+      "brand_tokens": [
+        "bdc",
+        "banqueducaire",
+        "بنكالقاهره"
+      ],
+      "domains": [
+        {
+          "domain": "bdc.com.eg",
+          "source_url": "https://www.bdc.com.eg/bdcwebsite/root-nav/banking-financial-awareness/security-alerts.html",
+          "found_on": "2026-12-23",
+          "status": "provisional",
+          "verified_by": "",
+          "last_verified": null
+        },
+        {
+          "domain": "banqueducaire.com",
+          "source_url": "https://www.banqueducaire.com/website/page/Home",
+          "found_on": "2026-12-23",
+          "status": "provisional",
+          "verified_by": "",
+          "last_verified": null
+        }
+      ],
+      "phones": [
+        {
+          "number": "16990",
+          "source_url": "https://www.bdc.com.eg/bdcwebsite/root-nav/banking-financial-awareness/call-center.html"
+        }
+      ]
+    },
+    {
+      "id": "cbe",
+      "name_en": "Central Bank of Egypt",
+      "name_ar": "البنك المركزي المصري",
+      "aliases": [
+        "Central Bank of Egypt",
+        "Central Bank",
+        "CBE",
+        "البنك المركزي المصري",
+        "البنك المركزي"
+      ],
+      "brand_tokens": [
+        "cbe",
+        "البنكالمركزي"
+      ],
+      "domains": [
+        {
+          "domain": "cbe.org.eg",
+          "source_url": "https://www.cbe.org.eg/en/payment-systems-and-services/instant-payment-network",
+          "found_on": "2026-12-23",
+          "status": "provisional",
+          "verified_by": "",
+          "last_verified": null
+        }
+      ],
+      "phones": []
+    },
+    {
+      "id": "instapay",
+      "name_en": "InstaPay",
+      "name_ar": "إنستاباي",
+      "aliases": [
+        "InstaPay",
+        "Insta Pay",
+        "إنستاباي",
+        "انستا باي",
+        "انستباي"
+      ],
+      "brand_tokens": [
+        "instapay",
+        "انستاباي"
+      ],
+      "domains": [
+        {
+          "domain": "instapay.eg",
+          "source_url": "https://www.instapay.eg/?lang=en",
+          "found_on": "2026-12-23",
+          "status": "provisional",
+          "verified_by": "",
+          "last_verified": null
+        },
+        {
+          "domain": "egyptianbanks.com",
+          "source_url": "https://www.egyptianbanks.com/instant-payment-network/",
+          "found_on": "2026-12-23",
+          "status": "provisional",
+          "verified_by": "",
+          "last_verified": null
+        }
+      ],
+      "phones": []
+    },
+    {
+      "id": "vodafone",
+      "name_en": "Vodafone Egypt (Vodafone Cash)",
+      "name_ar": "فودافون مصر (فودافون كاش)",
+      "aliases": [
+        "Vodafone Cash",
+        "Vodafone Egypt",
+        "Vodafone",
+        "فودافون كاش",
+        "فودافون"
+      ],
+      "brand_tokens": [
+        "vodafone",
+        "vodafonecash",
+        "فودافون"
+      ],
+      "domains": [
+        {
+          "domain": "vodafone.com.eg",
+          "source_url": "https://web.vodafone.com.eg/en/vodafone-cash",
+          "found_on": "2026-12-23",
+          "status": "provisional",
+          "verified_by": "",
+          "last_verified": null
+        }
+      ],
+      "phones": []
+    }
+  ]
+}
